@@ -249,6 +249,7 @@ if __name__ == "__main__":
     df.to_excel(excel_path, index=False, engine='openpyxl')
     print(f"\nУсі результати було успішно збережено у файл: {excel_path}")
 
+
     print("\nГенерація візуалізації пакування для малого прикладу...")
     small_problem_for_viz = {
         "name": "example", "capacity": 10, "items": [7, 5, 4, 3, 6, 2, 5]
